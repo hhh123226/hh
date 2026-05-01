@@ -1,4 +1,8 @@
 # hh
 
-ex01:HelloWorld 程序
+ex01:
+
+v1:HelloWorld
+
+v2:键盘输入并输出内容
 
